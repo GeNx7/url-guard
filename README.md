@@ -1,4 +1,4 @@
-# URL GUARD
+# URL GUARD :D parayla satan kardeslerime selam alın kullanın hayrını görün free url guard
 
 `discord.gg/`vanity URL'leri koruyan bir selfbot. Biri URL'yi değiştirmeye kalkarsa anında eski haline geri koyuyor, istersen o kişiyi banlıyor, log kanalına da "bakın bu yaptı" diye rapor geçiyor.
 
@@ -450,3 +450,4 @@ npm run check:live  # Canlı token/izin/kanal/audit kontrolü, hiçbir şeyi de�
 ## Lisans
 
 ISC. Detaylar `LICENSE` dosyasında. Kullan gitsin kanka, sadece lisansı silme yeter. Discord ToS ihlalinden doğacak hesap kısıtlamalarından falan ben sorumlu değilim, kullanım sorumluluğu sende.
+<img width="1069" height="191" alt="image" src="https://github.com/user-attachments/assets/bffda25c-0c53-4cb4-9caa-727f5b9419e7" />
