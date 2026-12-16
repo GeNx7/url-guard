@@ -1,6 +1,6 @@
 # URL GUARD
 
-`discord.gg/senin-sunucun` gibi vanity URL'leri koruyan bir selfbot. Biri URL'yi değiştirmeye kalkarsa anında eski haline geri koyuyor, istersen o kişiyi banlıyor, log kanalına da "bakın bu yaptı" diye rapor geçiyor.
+`discord.gg/`vanity URL'leri koruyan bir selfbot. Biri URL'yi değiştirmeye kalkarsa anında eski haline geri koyuyor, istersen o kişiyi banlıyor, log kanalına da "bakın bu yaptı" diye rapor geçiyor.
 
 Baştan söyleyeyim: bu olay user token ile çalışıyor, yani Discord ToS'a aykırı. Hesabın banlanabilir, risk tamamen sende. Token'ını kimseye verme, `.env` dosyasını da git'e falan atma. Ben uyarımı yaptım xd
 
