@@ -1,0 +1,45 @@
+{
+  "name": "url-guard",
+  "version": "1.0.0",
+  "description": "Discord Vanity URL Guard (self-bot) with token cache, TOTP auth, proxy support",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "cli": "node src/cli.js",
+    "add-account": "node src/cli.js add-account",
+    "set-token": "node src/cli.js set-token",
+    "qr-login": "node src/cli.js qr-login",
+    "status": "node src/cli.js status",
+    "test-proxy": "node src/cli.js test-proxy",
+    "proxy:check": "node scripts/proxy-check.js",
+    "test": "node scripts/self-test.js",
+    "test:db": "node scripts/db-test.js",
+    "check:live": "node scripts/live-check.js",
+    "mongo": "node scripts/mongo.js",
+    "mongo:start": "node scripts/mongo.js start",
+    "mongo:stop": "node scripts/mongo.js stop",
+    "mongo:status": "node scripts/mongo.js status"
+  },
+  "keywords": [
+    "discord",
+    "guard",
+    "vanity",
+    "selfbot"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "discord.js-selfbot-v13": "^3.7.1",
+    "dotenv": "^16.6.1",
+    "https-proxy-agent": "^7.0.6",
+    "moment": "^2.31.0",
+    "mongoose": "^8.24.8",
+    "otplib": "^12.0.1",
+    "socks-proxy-agent": "^8.0.5"
+  }
+}
